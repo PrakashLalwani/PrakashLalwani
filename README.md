@@ -13,6 +13,15 @@ Lately I've been focused on **AI-assisted engineering**: giving coding agents th
 | [edifact-lite](https://github.com/PrakashLalwani/edifact-lite) | Lightweight UN/EDIFACT toolkit (syntax, envelopes, CODECO and BAPLIE mapping) for container-logistics integrations |
 | [webhook-relay](https://github.com/PrakashLalwani/webhook-relay) | Reliable webhook delivery in Go: transactional outbox, backoff with jitter, rate limits, signed payloads, dead letters |
 
+### Distributed-systems deep dives
+
+| Project | What it shows |
+|---|---|
+| [consistency-lab](https://github.com/PrakashLalwani/consistency-lab) | Consistency models hands-on: quorum/ABD, sequential, causal (vector clocks, sessions), eventual (LWW vs CRDTs), with a linearizability checker and fault injection (Go) |
+| [raft-lite](https://github.com/PrakashLalwani/raft-lite) | Raft consensus with deterministic simulation testing and continuous safety-invariant checks (Go) |
+| [saga-orchestrator](https://github.com/PrakashLalwani/saga-orchestrator) | Distributed transactions without 2PC: durable sagas, outbox, compensation, crash recovery (Java) |
+| [lsm-kv](https://github.com/PrakashLalwani/lsm-kv) | LSM-tree storage engine: WAL, SSTables, Bloom filters, compaction, crash-tested durability (Go) |
+
 ### Toolbox
 Java · Spring Boot · Node.js · Go (learning in public) · Kafka · ActiveMQ · Azure Service Bus · Kubernetes · Azure · PostgreSQL · Redis · Elasticsearch
 
